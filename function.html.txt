@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html><head>
+<title>javaScript Functions</title>
+</head><body>
+<h2>javaScript Functions Output</h2>
+<script>
+//Example 1: Normal Function
+function add() {
+let a = 10;
+let b = 20;
+document. write ("Normal Function:" + (a + b) + "<br>");
+}
+add():
+function greet(name) {
+document write("Parameter Function Hello"+name+"<br>"};
+greet("sai");
+const sum = (a,b)=>a+b;
+document.write("Arrow Funtion:"+ sum(10,20)));
+
+</script>
+</body></html>
